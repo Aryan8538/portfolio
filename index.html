@@ -339,7 +339,7 @@
             <div class="project-emoji" aria-hidden="true">💹</div>
             <h3 class="project-title">FinSight AI – AI Financial Advisor App</h3>
             <p class="project-desc">
-              A dual-layer AI advisor platform targeting student financial literacy. Built using Groq (Llama-3.3) and Gemini APIs with an in-memory caching layer for stock data and optimized Express + MongoDB REST endpoints.
+              A dual-layer AI advisor platform using Groq (Llama-3.3) and Gemini (2.5 Flash) with a rule-based fallback, maintaining 100% uptime. Features a TTL-based caching layer for stock data cutting external API calls by 60%, optimized Express + MongoDB endpoints (20–45 ms latency), and automated backend unit tests.
             </p>
             <div class="project-tags">
               <span class="tag">React.js</span>
@@ -441,17 +441,16 @@
           <article class="project-card reveal" data-category="ai python">
             <div class="project-number">05 / AI & NLP</div>
             <div class="project-emoji" aria-hidden="true">📄</div>
-            <h3 class="project-title">ResumeIQ AI – AI Resume Screener</h3>
+            <h3 class="project-title">ResumeIQ AI – AI-Powered Resume Screening Assistant</h3>
             <p class="project-desc">
-              An enterprise-grade AI resume screening assistant that parses PDF/DOCX resumes, analyzes candidate fit against job descriptions, identifies skill gaps, generates custom interview questions, and includes a RAG-powered chatbot for contextual querying.
+              An AI-powered resume screening assistant that parses resumes, matches candidates against job descriptions, and flags skill gaps. Engineered a RAG chatbot grounded in candidate files using Gemini Embeddings and a persistent ChromaDB vector store, with JD matching and interview-question generation powered by Gemini 2.0 Flash.
             </p>
             <div class="project-tags">
-              <span class="tag">Python</span>
               <span class="tag">Streamlit</span>
-              <span class="tag">Gemini API</span>
-              <span class="tag">RAG</span>
-              <span class="tag">Vector DB</span>
-              <span class="tag">NLP</span>
+              <span class="tag">Gemini 2.0 Flash</span>
+              <span class="tag">Gemini Embeddings</span>
+              <span class="tag">ChromaDB</span>
+              <span class="tag">spaCy NER</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Aryan8538/ResumeIQ-AI" target="_blank" class="project-link" aria-label="View Code for ResumeIQ AI on GitHub">
